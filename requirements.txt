@@ -5,3 +5,10 @@ transformers
 torch
 python-dotenv
 matplotlib
+pytest
+pytest-cov
+black
+flake8
+mypy
+safety
+bandit
